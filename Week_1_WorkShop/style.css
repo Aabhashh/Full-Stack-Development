@@ -1,0 +1,255 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #ede7f6, #fce4ec);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Main Header */
+header {
+    background: linear-gradient(135deg, #173b65, #2878b5, #7654b5);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    color: #e0edff;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #102d4d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ec62a6;
+    color: white;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(80, 50, 130, 0.08);
+}
+
+section h2 {
+    color: #58319b;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #ec62a6;
+    padding-bottom: 8px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* Welcome section */
+.welcome {
+    background: linear-gradient(120deg, #dbeafe, #e9d5ff);
+}
+
+.welcome img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Courses using CSS Grid */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-container article {
+    background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #c5cae9;
+    transition: 0.3s;
+}
+
+.course-container article:nth-child(2) {
+    background: linear-gradient(135deg, #e0f7fa, #e3f2fd);
+}
+
+.course-container article:nth-child(3) {
+    background: linear-gradient(135deg, #fce4ec, #f3e5f5);
+}
+
+.course-container article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(80, 50, 130, 0.15);
+}
+
+.course-container img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.course-container h3 {
+    color: #58319b;
+    margin-bottom: 8px;
+}
+
+/* Links */
+a {
+    color: #2878b5;
+}
+
+article a {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+article a:hover {
+    color: #ec62a6;
+    text-decoration: underline;
+}
+
+/* Learning resources */
+#resources article {
+    background-color: #fff3e0;
+    padding: 15px;
+    margin: 12px 0;
+    border-left: 5px solid #ff9800;
+    border-radius: 5px;
+}
+
+/* Images and captions */
+figure {
+    margin: 15px 0;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+figcaption {
+    color: #666;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Video and audio */
+video {
+    width: 100%;
+    max-width: 600px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+audio {
+    width: 100%;
+    margin: 15px 0;
+}
+
+/* Aside section */
+aside {
+    background: linear-gradient(120deg, #d1f2eb, #dbeafe);
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+aside h2 {
+    color: #2878b5;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #102d4d, #58319b);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Tablet screen */
+@media (max-width: 768px) {
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
+
+  /*Mobile screen*/
+@media (max-width: 480px) {
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
